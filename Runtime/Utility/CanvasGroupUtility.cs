@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace FoxTools.Utility
+namespace FoxTools
 {
     public static class CanvasGroupUtility
     {

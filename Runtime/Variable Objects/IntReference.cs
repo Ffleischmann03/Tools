@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace FoxTools.VariableObjects
+namespace FoxTools
 {
     [Serializable]
     public class IntReference

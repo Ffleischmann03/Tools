@@ -1,7 +1,7 @@
 using UnityEngine;
 
 
-namespace FoxTools.Components
+namespace FoxTools
 {
     public class RotateOverTime : MonoBehaviour
     {

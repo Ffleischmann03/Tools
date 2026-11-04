@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace FoxTools.Components
+namespace FoxTools
 {
     public class TemporaryActivation : MonoBehaviour
     {

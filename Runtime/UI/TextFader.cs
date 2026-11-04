@@ -1,12 +1,8 @@
-#define FOXTOOLS_DOTWEEN
-
-#if FOXTOOLS_DOTWEEN
-
 using System;
 using UnityEngine;
 using DG.Tweening;
 
-namespace FoxTools.UI
+namespace FoxTools
 {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(CanvasGroup))]
@@ -127,5 +123,3 @@ namespace FoxTools.UI
         }
     }
 }
-
-#endif

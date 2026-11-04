@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace FoxTools.Components
+namespace FoxTools
 {
     [RequireComponent(typeof(CanvasGroup))]
     public class CanvasGroupStartSettings : MonoBehaviour

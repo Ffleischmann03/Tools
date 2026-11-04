@@ -1,3 +1,7 @@
 {
-  "name": "Fox.Tools"
+    "name": "Fox.Tools",
+    "references": [
+        "Unity.TextMeshPro",
+        "Unity.ugui"
+    ]
 }

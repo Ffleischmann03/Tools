@@ -1,9 +1,19 @@
 {
-  "name": "Fox.Tools.Editor",
-  "references": [
-    "Fox.Tools"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ]
+    "name": "Fox.Tools.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Fox.Tools",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }

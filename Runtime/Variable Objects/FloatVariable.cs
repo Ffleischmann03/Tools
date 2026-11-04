@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace FoxTools.VariableObjects
+namespace FoxTools
 {
     [CreateAssetMenu(menuName = "Variable Objects/Float Variable", fileName = "New Float Variable")]
     public class FloatVariable : ScriptableObject
