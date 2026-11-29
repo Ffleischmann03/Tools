@@ -4,7 +4,7 @@ using UnityEngine;
 
 [CreateAssetMenu(
     fileName = "New Color Palette",
-    menuName = "Residue Evil/UI/Color Palette")]
+    menuName = "FoxTools/UI/Color Palette")]
 public class ColorPalette : ScriptableObject
 {
     [Serializable]

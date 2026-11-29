@@ -13,12 +13,30 @@ MonoBehaviour:
   m_Name: Base Color Palette
   m_EditorClassIdentifier: Assembly-CSharp::ColorPalette
   colors:
-  - color: {r: 0, g: 1, b: 0.17926908, a: 1}
-    name: Good Guys
-    id: 9172939faf5649bf85ba128912eb270e
-  - color: {r: 1, g: 0.019385792, b: 0, a: 1}
-    name: Bad Guys
-    id: 4b1de8bd19aa4093ad7eca05ad963648
+  - color: {r: 0.61960787, g: 0.5019608, b: 0.7294118, a: 1}
+    name: Granny Text
+    id: 02bb5d3a2f804f4ebbb69f7285bd2b33
+  - color: {r: 0.80392164, g: 0.73333335, b: 0.2509804, a: 1}
+    name: Farmer Text
+    id: d8931c1f5a874c70b6b54f290a823168
+  - color: {r: 0.6039216, g: 0.6784314, b: 0.8196079, a: 1}
+    name: Monk Text
+    id: c6874841203d41e1ae448dd3ac2147f0
+  - color: {r: 0.76470596, g: 0.47450984, b: 0.40000004, a: 1}
+    name: Chef Text
+    id: d0d873ef7cf04193af48115659eece66
+  - color: {r: 0.45882356, g: 0.7058824, b: 0.20784315, a: 1}
+    name: Mutant Text
+    id: a433a910656842de808b29852ba85fe0
   - color: {r: 1, g: 1, b: 1, a: 1}
-    name: Neutral
-    id: 3fea3e1f36424999b27685c8f0a3a8c1
+    name: Damage Numbers - Enemies
+    id: 509d842149a742ec98ad6283991838af
+  - color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    name: Damage Numbers - Zero
+    id: 3450ae5cff2240f793dbe1ed86b24fb3
+  - color: {r: 1, g: 0.5613208, b: 0.5613208, a: 1}
+    name: Damage Numbers - Recruits
+    id: deeb5d5f6bb449d298c37f8f872e38dc
+  - color: {r: 0.37068352, g: 0.9245283, b: 0.40247908, a: 1}
+    name: Damage Numbers - Heal
+    id: 13fd3e87313a425db4379a83b9920556
